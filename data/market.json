@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "region": "Toscana",
   "fuel": {
-    "diesel_self_eur_l": 2.157,
-    "petrol_self_eur_l": 1.897,
-    "lpg_served_eur_l": 0.807,
+    "diesel_self_eur_l": 2.147,
+    "petrol_self_eur_l": 1.877,
+    "lpg_served_eur_l": 0.817,
     "methane_served_eur_kg": null
   },
   "electricity": {
