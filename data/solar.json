@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "source": "European Commission JRC PVGIS 5.3",
   "yield_kwh_per_kwp": {
+    "Pisa": 1409,
     "Firenze": 1374,
     "Lucca": 1349,
     "Livorno": 1436,
